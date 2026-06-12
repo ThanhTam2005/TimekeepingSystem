@@ -1,0 +1,24 @@
+﻿@page
+@model TimekeepingSystem.Pages.Account.RegisterModel
+@{
+    <h2>Đăng ký</h2>
+
+    <form method="post">
+        <input asp-for="User.FullName" placeholder="Họ tên" />
+        <br /><br />
+
+        <input asp-for="User.Email" placeholder="Email" />
+        <br /><br />
+
+        <input asp-for="User.Password"
+               type="password"
+               placeholder="Mật khẩu" />
+        <br /><br />
+
+        <button type="submit">
+            Đăng ký
+        </button>
+    </form>
+
+    <p>@Model.Message</p>
+}
